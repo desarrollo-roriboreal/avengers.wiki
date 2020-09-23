@@ -1,2 +1,5 @@
-## Welcome to the avengers wiki!
-## ¡Bienvenido a la wiki de avengers!
+### Welcome to the avengers wiki!
+### ¡Bienvenido a la wiki de avengers!
+
+### Instalación
+[Instalación](Instalación)
